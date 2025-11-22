@@ -1,0 +1,128 @@
+body {
+    margin: 0;
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    padding: 50px 0;
+}
+
+.container {
+    width: 750px;
+    margin: auto;
+    background: rgba(255,255,255,0.95);
+    padding: 40px;
+    border-radius: 25px;
+    backdrop-filter: blur(5px);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+}
+
+.title {
+    text-align: center;
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #6e7ffc;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.2);
+}
+
+/* Seçim alanı */
+.selection-area h2, .list-area h2 {
+    margin-bottom: 15px;
+    color: #ff6ecb;
+    text-shadow: 1px 1px 3px rgba(0,0,0,0.1);
+}
+
+.items {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 15px;
+    margin-bottom: 20px;
+}
+
+.items label {
+    position: relative;
+    padding: 12px 18px;
+    border-radius: 15px;
+    background: linear-gradient(90deg, #ff6ecb, #7effa1);
+    color: #fff;
+    font-weight: bold;
+    cursor: pointer;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.items label:hover {
+    transform: scale(1.1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.items input[type="checkbox"] {
+    display: none;
+}
+
+.items input[type="checkbox"]:checked + span {
+    background: linear-gradient(90deg, #6e7ffc, #8fd3f4);
+    padding: 12px 18px;
+    border-radius: 15px;
+}
+
+/* Buton */
+#addBtn {
+    padding: 14px 30px;
+    border: none;
+    border-radius: 20px;
+    background: linear-gradient(90deg, #ff4ec1, #67ff98);
+    color: #fff;
+    font-size: 16px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+#addBtn:hover {
+    transform: scale(1.05);
+    background: linear-gradient(90deg, #ff6ecb, #7effa1);
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+/* Liste alanı */
+.list-area {
+    margin-top: 30px;
+}
+
+#selectedList {
+    list-style: none;
+    padding: 0;
+}
+
+#selectedList li {
+    background: linear-gradient(135deg, #a1c4fd, #c2e9fb);
+    color: #333;
+    padding: 14px 20px;
+    margin-bottom: 12px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.15);
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    transition: all 0.3s ease;
+}
+
+#selectedList li:hover {
+    transform: translateX(5px);
+    background: linear-gradient(135deg, #ff6ecb, #7effa1);
+    color: #fff;
+}
+
+.remove-btn {
+    background: #ff4e4e;
+    border: none;
+    padding: 6px 12px;
+    border-radius: 12px;
+    color: #fff;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.remove-btn:hover {
+    transform: scale(1.1);
+    background: #ff1f1f;
+}

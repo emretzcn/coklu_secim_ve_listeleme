@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <title>Çoklu Seçim ve Listeleme</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+    <h1 class="title">📝 Çoklu Seçim ve Listeleme</h1>
+
+    <div class="selection-area">
+        <h2>Öğeleri Seçin</h2>
+        <div class="items">
+            <label><input type="checkbox" value="Elma"><span>Elma</span></label>
+            <label><input type="checkbox" value="Armut"><span>Armut</span></label>
+            <label><input type="checkbox" value="Muz"><span>Muz</span></label>
+            <label><input type="checkbox" value="Çilek"><span>Çilek</span></label>
+            <label><input type="checkbox" value="Kivi"><span>Kivi</span></label>
+            <label><input type="checkbox" value="Üzüm"><span>Üzüm</span></label>
+        </div>
+        <button id="addBtn">Listeye Ekle</button>
+    </div>
+
+    <div class="list-area">
+        <h2>Seçilen Öğeler</h2>
+        <ul id="selectedList">
+            <!-- Dinamik olarak eklenen öğeler buraya gelecek -->
+        </ul>
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
